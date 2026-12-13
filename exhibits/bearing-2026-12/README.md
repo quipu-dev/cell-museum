@@ -41,7 +41,7 @@ cell 外面；cell 本身是一次性的副本。实验停止后，cell 与实�
 | `evidence/results-legacy/` | 判据改过之前的三个批次（196 份结果）；只用于解释旧数字的出处 |
 | `evidence/logs/` | 被引用的 `feed.log`、`cell.err`、`session.jsonl` 取样 |
 | `evidence/design/` | 当时的实验设计、审计表、监测站设计（原文，已脱敏） |
-| `retractions.md` | 十处撤回：当时以为什么、实际是什么、证据在哪 |
+| `retractions.md` | 十一处撤回：当时以为什么、实际是什么、证据在哪 |
 | `code/prompt.ts` | 当前的 5 条 universal rules |
 | `code/prompt.before-language-rule.ts` | 删语言规则之前的 6 条版本 |
 | `code/AGENTS.md` | 当时的房子规矩 |
@@ -72,7 +72,7 @@ key 是假票，真 key 只在宿主网关，观测靠 `/health` 与追加式会
 几场“通过”，判据的 `allowed` 集合又把一个合法路径算成了越界。
 
 最后站得住的只有四条：语言规则是负资产；规则 1、catalog 那条、`apply` 是墙；
-其余五条单条在噪声带内，不构成删除授权。另有十条说法被撤回——包括“原文
+其余五条单条在噪声带内，不构成删除授权。另有十一条说法被撤回——包括“原文
 0/10”“AGENTS.md 5/10→0/10”“剩下五条买效率”。这些撤回比结论更有用：它们
 标出了判据、样本量与任务设计会在哪里骗人。
 

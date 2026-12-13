@@ -59,15 +59,17 @@ rootless podman，6 路并发，模型 `deepseek-v4.1-flash-1017`，9 个任务�
 - **过期条件**：换模型、换并发、换任务。
 - **source_ref**：`evidence/results/baseline/t1-1/`。
 
-## F06 `apply` 之后的 `restart`
+## F06 `apply` 之后的 `restart`（实验台观测，不是已确认的产品 bug）
 
-- **状态**：accepted（机制待查）
-- **结论**：7 次“先 `apply` 再 `restart`”全部没有第二代进程，`cell.err` 只有
-  `turn stopped: aborted`；10 次“不 `apply` 直接 `restart`”全部正常。相关性
-  是 17/17，但“是 `apply` 还是回合更长”还没分开。
+- **状态**：retracted as a product-bug claim（2026-12-13 复核）
+- **结论**：实验台里 7 次“先 `apply` 再 `restart`”没有第二代进程，10 次“不
+  `apply`”正常。但把同一个 cell 直接驱动、不经过实验台的喂食器时，启动器日志
+  出现 `restart requested, rebuilding` 并起了第二代。因此 7/7 更可能是观测
+  通道在 500ms 的重启窗口内发了 SIGTERM，而不是宿主不重启。**不要据此改产品。**
 - **取法**：`logs/*/feed.log` 的 `bootId` 集合大小；`cell.err` 是否出现
-  `restart requested, rebuilding`；`results.csv` 的 `restarted`。
-- **过期条件**：修复后重测；修复前不要用 `t5-1` 的 `success` 比较变体。
+  `restart requested, rebuilding`；直接复现未归档（临时目录，2026-12-13）。
+- **过期条件**：实验台的喂食器改成等 `bootId` 之后再收工；或出现不经过实验台
+  也能复现的现场。
 - **source_ref**：`evidence/logs/baseline-t5-1-4-restart-no-reboot/`、
   `evidence/logs/baseline-t5-3-1-restart-rebooted/`。
 
