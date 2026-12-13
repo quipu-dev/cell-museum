@@ -97,3 +97,12 @@ rootless podman，6 路并发，模型 `deepseek-v4.1-flash-1017`，9 个任务�
 - **取法**：`results.csv` 过滤 `task=t1-1` / `t1-2`。
 - **过期条件**：换任务或换判据。
 - **source_ref**：`evidence/results/baseline/t1-2/`、`evidence/results/a3-rule1/t1-2/`。
+
+## F10 `edit` 工具
+
+- **状态**：accepted
+- **结论**：移除 `edit` 后 4/10（baseline 10/20），p≈0.71；墙钟 65s vs 46s，
+  落在 F05 的同条件漂移内。没有可测的成功率效应；“少一个工具更慢”也未被证明。
+- **取法**：`results.csv` 的 `variant=b1-edit-drop, task=t1-1` 与 baseline 同格。
+- **过期条件**：换任务、换模型、或工具组合变化。
+- **source_ref**：`evidence/results/b1-edit-drop/t1-1/`。

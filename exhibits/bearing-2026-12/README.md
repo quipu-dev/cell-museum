@@ -41,6 +41,7 @@ cell 外面；cell 本身是一次性的副本。实验停止后，cell 与实�
 | `evidence/results-legacy/` | 判据改过之前的三个批次（196 份结果）；只用于解释旧数字的出处 |
 | `evidence/logs/` | 被引用的 `feed.log`、`cell.err`、`session.jsonl` 取样 |
 | `evidence/design/` | 当时的实验设计、审计表、监测站设计（原文，已脱敏） |
+| `retractions.md` | 十处撤回：当时以为什么、实际是什么、证据在哪 |
 | `code/prompt.ts` | 当前的 5 条 universal rules |
 | `code/prompt.before-language-rule.ts` | 删语言规则之前的 6 条版本 |
 | `code/AGENTS.md` | 当时的房子规矩 |
@@ -77,7 +78,7 @@ key 是假票，真 key 只在宿主网关，观测靠 `/health` 与追加式会
 
 实验停在这里。剩下的问题是任务覆盖与跨模型泛化，不是再跑几轮能回答的；
 它们进了 `open/`。方法与坑留在 `practices/`，取舍留在 `decisions/`，测量留在
-`facts/`。原始数据删除，证据与仪器留下。
+`facts/`。原始数据不在本仓库；证据与仪器留下。
 
 ## 四类载体
 
