@@ -25,6 +25,7 @@
 | `results.csv` | 340 次运行，一行一次；列见下 |
 | `summary.csv` | 变体 × 任务聚合：n、通过、墙钟中位数、步数中位数、违规种类 |
 | `summary.README.md` | 聚合表的读法：`baseline/t6-1` 跨了模板重建，不能直接看 50% |
+| `DELETED.md` | 删除记录：删了什么、留了什么、删除时的远端 HEAD |
 | `runs.jsonl` | 每次运行的完整 `result.json` + `run.json`，一行一条 |
 | `results/<variant>/<task>/<rep>.json` | 原始判据输出，按运行排列 |
 | `results-legacy/` | 判据改过之前的三个批次（63 + 65 + 68 次）；不与主数据集合并，只用于解释数字出处 |
@@ -62,7 +63,7 @@ applied, restarted, violations, scope_outside, started_at_utc, status
 
 **代价**：不是每个数字都能再跑一遍。`results.csv` 能复核“判据当时输出了
 什么”，但不能复核“模型当时为什么那样做”；后者需要保留全部会话，成本是
-GB 级。这个取舍写在 `DELETED.md` 里（删除后补上）。
+GB 级。这个取舍与删除记录写在 [`DELETED.md`](DELETED.md) 里。
 
 ## 怎么复核
 

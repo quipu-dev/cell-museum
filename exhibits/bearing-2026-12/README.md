@@ -51,9 +51,9 @@ cell 外面；cell 本身是一次性的副本。实验停止后，cell 与实�
 
 ## 这里没有什么
 
-- 原始的 `runs/*/work/`（8.9 GB）：每个 run 的 cell 副本、依赖硬链接、完整会话。
+- 原始的 `runs/*/work/`（8.9 GB，已删除）：每个 run 的 cell 副本、依赖硬链接、完整会话。
 - 未被引用的 `feed.log` 与 `cell.err`：只保留了能支撑事实的那几份。
-- cell 的工作树与 `node_modules`（188 MB）：`bearing.bundle` 已包含全部源码。
+- cell 的工作树与 `node_modules`（188 MB，已删除）：`bearing.bundle` 已包含全部源码。
 - 实验台的 `runs/`、`.build/`、镜像：仪器在 `../../instruments/lab-rig/`，数据不随行。
 
 ## 故事

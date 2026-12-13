@@ -45,7 +45,8 @@ tools/                    取样与索引脚本
 ## 状态
 
 - `exhibits/bearing-2026-12/`：证据已取样，四类载体（决定 / 做法 / 事实 / 未决）已写；
-  故事已落。主仓库迁移与原始目录删除不在本仓库范围内。
+  故事已落。主仓库迁移与原始目录删除已由馆外完成，删除记录见
+  `exhibits/bearing-2026-12/evidence/DELETED.md`。
 - `instruments/lab-rig/`：实验台冻结副本，路径与上游地址已脱敏。
 - `tools/export-results.py`：把 `runs/` 读成 `results.csv` / `summary.csv` / `runs.jsonl` 的取样器。
 
