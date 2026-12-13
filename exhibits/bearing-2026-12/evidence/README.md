@@ -88,3 +88,10 @@ cat results/baseline/t1-1/1.json
   `results.csv` 的 `started_at_utc` 能区分批次，但同一变体跨批次不能直接合并。
 - 语言规则实验的中间版本（“跟随用户语言”“删语言词”）没有留下可归档的变体运行；
   只有审计表里的计数。见 `facts/` 与 `open/`。
+
+## bundle 的边界
+
+`bearing.bundle` 是原始历史（已选定保留）。clone 后可能看到 cell 自带的
+provider / 密钥变量名占位符，以及产品测试里的 `*.example` 占位域名；没有真实
+厂商地址或凭证。读那部分时把它当历史源码，不要当配置。脱敏边界见
+[`SANITIZE.md`](../../../SANITIZE.md)。

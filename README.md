@@ -43,9 +43,17 @@ tools/                    取样与索引脚本
 
 ## 状态
 
-- `exhibits/bearing-2026-12/`：证据已取样（2026-12-13）。故事与四类载体待写。
+- `exhibits/bearing-2026-12/`：证据已取样，四类载体（决定 / 做法 / 事实 / 未决）已写；
+  故事已落。主仓库迁移与原始目录删除不在本仓库范围内。
 - `instruments/lab-rig/`：实验台冻结副本，路径与上游地址已脱敏。
 - `tools/export-results.py`：把 `runs/` 读成 `results.csv` / `summary.csv` / `runs.jsonl` 的取样器。
+
+## 许可
+
+- **代码**（`tools/`、`instruments/`、`exhibits/*/code/` 里的源码）：Apache-2.0，见 `LICENSE`。
+- **文档与展品叙述**（`README.md`、`exhibits/**/*.md`、`SANITIZE.md`）：CC BY 4.0，见 `LICENSE-docs`。
+- `bearing.bundle` 是原始历史，随 cell 的 Apache-2.0 许可；来源与边界见 `NOTICE` 与
+  `SANITIZE.md`。
 
 ## 规则
 
@@ -54,7 +62,3 @@ tools/                    取样与索引脚本
 3. **索引是派生物。** `MANIFEST.md` 由脚本从 front matter 生成；不手工维护。
 4. **没有运行入口。** 这里没有 `start.js`、没有 agent 循环、没有会自动重写文件的进程。
 5. **发布前脱敏。** 不要出现宿主路径、主机名、账号、厂商 URL、密钥。
-
-## 许可
-
-待定：建议代码 Apache-2.0、文档 CC-BY-4.0，并附 `NOTICE` 说明展品来源。

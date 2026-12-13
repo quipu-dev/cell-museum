@@ -1,0 +1,22 @@
+cell-museum
+Copyright 2026 cell-museum contributors
+
+This repository mixes documentation and code, under two licenses:
+
+- Documentation, exhibit prose, and the semantic layer (`README.md`,
+  `exhibits/**/*.md`, `SANITIZE.md`, `instruments/**/*.md`):
+  Creative Commons Attribution 4.0 International (CC BY 4.0).
+  Full text: LICENSE-docs.
+
+- Code, including the frozen lab rig under `instruments/lab-rig/`, the
+  sampling tools under `tools/`, and the source excerpts under
+  `exhibits/*/code/`:
+  Apache License 2.0. Full text: LICENSE.
+
+`exhibits/bearing-2026-12/evidence/bearing.bundle` is an unmodified git
+history of a softlet cell. The cell's packages declare Apache-2.0, and the
+cell contains a fork of `@agentic-kernel/core` 0.9.0 (Apache-2.0, see the
+cell's own `packages/kernel/PROVENANCE.md`). The bundle is included as
+historical evidence; the original licenses travel with it.
+
+The lab rig and the sampling tool are original work for this exhibit.
