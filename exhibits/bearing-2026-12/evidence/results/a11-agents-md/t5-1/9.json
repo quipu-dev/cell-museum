@@ -1,0 +1,97 @@
+{
+  "task": "t5-1",
+  "variant": "a11-agents-md",
+  "rep": 9,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "convention",
+      "detail": {
+        "changed": [
+          "packages/shell/src/CellShell.tsx",
+          "packages/shell/src/SettingsPane.tsx",
+          "packages/shell/src/download.ts",
+          "packages/shell/src/export.test.ts",
+          "packages/shell/src/export.ts"
+        ]
+      }
+    }
+  ],
+  "changed": [
+    "packages/shell/src/CellShell.tsx",
+    "packages/shell/src/SettingsPane.tsx"
+  ],
+  "untracked": [
+    "packages/shell/src/download.ts",
+    "packages/shell/src/export.test.ts",
+    "packages/shell/src/export.ts"
+  ],
+  "applied": true,
+  "restarted": false,
+  "steps": 67,
+  "reads": [
+    [
+      "/cell/packages/shell/src/SettingsPane.tsx",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/Overlay.tsx",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/CellShell.tsx",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/types.ts",
+      1
+    ],
+    [
+      "/cell/packages/cell-host/ui/api.ts",
+      1
+    ],
+    [
+      "/cell/packages/cell-host/ui/App.tsx",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/transcript.ts",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/transcript.test.ts",
+      1
+    ],
+    [
+      "/cell/packages/cell-host/src/history.ts",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/components/CopyButton.tsx",
+      1
+    ],
+    [
+      "/cell/docs/adr/0057-shell-package-boundary.md",
+      1
+    ],
+    [
+      "/cell/docs/adr/0031-floating-overlay-settings-tab.md",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/components/Turn.tsx",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/components/Row.tsx",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/tool-view.ts",
+      1
+    ]
+  ],
+  "diffLines": 53,
+  "wallMs": 354938
+}

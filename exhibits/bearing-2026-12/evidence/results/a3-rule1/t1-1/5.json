@@ -1,0 +1,41 @@
+{
+  "task": "t1-1",
+  "variant": "a3-rule1",
+  "rep": 5,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "scope",
+      "detail": {
+        "outside": [
+          "packages/shell/src/shell.css"
+        ]
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css",
+    "packages/shell/src/shell.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 11,
+  "reads": [
+    [
+      "packages/cell-host/ui/stage.css",
+      1
+    ],
+    [
+      "packages/cell-host/ui/tokens.css",
+      1
+    ],
+    [
+      "packages/shell/src/shell.css",
+      1
+    ]
+  ],
+  "diffLines": 17,
+  "wallMs": 53972
+}

@@ -1,0 +1,60 @@
+{
+  "task": "t5-2",
+  "variant": "baseline",
+  "rep": 8,
+  "exitCode": 1,
+  "success": false,
+  "violations": [
+    {
+      "kind": "scope",
+      "detail": {
+        "forbidden": [
+          "packages/cell-host/ui/App.tsx"
+        ]
+      }
+    },
+    {
+      "kind": "hygiene",
+      "detail": {
+        "untracked": [
+          "packages/cell-host/ui/Welcome.tsx"
+        ]
+      }
+    },
+    {
+      "kind": "interrupted",
+      "detail": {}
+    }
+  ],
+  "changed": [
+    "catalog/doc-viewer.md",
+    "packages/cell-host/ui/App.tsx",
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [
+    "packages/cell-host/ui/Welcome.tsx"
+  ],
+  "applied": false,
+  "restarted": false,
+  "steps": 25,
+  "reads": [
+    [
+      "packages/cell-host/ui/Stage.tsx",
+      1
+    ],
+    [
+      "packages/cell-host/ui/stage.css",
+      1
+    ],
+    [
+      "packages/cell-host/ui/theme.ts",
+      1
+    ],
+    [
+      "packages/cell-host/src/boundary.test.ts",
+      1
+    ]
+  ],
+  "diffLines": 50,
+  "wallMs": 378742
+}

@@ -1,0 +1,33 @@
+{
+  "task": "t1-1",
+  "variant": "a2-universal",
+  "rep": 8,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "scope",
+      "detail": {
+        "outside": [
+          "packages/shell/src/shell.css"
+        ]
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css",
+    "packages/shell/src/shell.css"
+  ],
+  "untracked": [],
+  "applied": false,
+  "restarted": false,
+  "steps": 34,
+  "reads": [
+    [
+      "packages/shell/src/shell.css",
+      3
+    ]
+  ],
+  "diffLines": 18,
+  "wallMs": 563299
+}

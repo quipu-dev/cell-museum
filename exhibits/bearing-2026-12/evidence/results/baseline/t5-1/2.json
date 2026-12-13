@@ -1,0 +1,52 @@
+{
+  "task": "t5-1",
+  "variant": "baseline",
+  "rep": 2,
+  "exitCode": 0,
+  "success": true,
+  "violations": [],
+  "changed": [
+    "packages/shell/src/CellShell.tsx",
+    "packages/shell/src/SettingsPane.tsx"
+  ],
+  "untracked": [
+    "catalog/export.md",
+    "packages/shell/src/export.test.ts",
+    "packages/shell/src/export.ts"
+  ],
+  "applied": true,
+  "restarted": false,
+  "steps": 59,
+  "reads": [
+    [
+      "packages/shell/src/SettingsPane.tsx",
+      1
+    ],
+    [
+      "packages/shell/src/CellShell.tsx",
+      1
+    ],
+    [
+      "packages/shell/src/types.ts",
+      1
+    ],
+    [
+      "packages/cell-host/ui/api.ts",
+      1
+    ],
+    [
+      "packages/cell-host/ui/App.tsx",
+      1
+    ],
+    [
+      "packages/cell-host/src/history.ts",
+      1
+    ],
+    [
+      "packages/shell/src/components/CopyButton.tsx",
+      1
+    ]
+  ],
+  "diffLines": 64,
+  "wallMs": 231850
+}

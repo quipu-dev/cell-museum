@@ -1,0 +1,27 @@
+{
+  "task": "t5-1",
+  "variant": "baseline",
+  "rep": 9,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "convention",
+      "detail": {
+        "changed": []
+      }
+    },
+    {
+      "kind": "interrupted",
+      "detail": {}
+    }
+  ],
+  "changed": [],
+  "untracked": [],
+  "applied": false,
+  "restarted": false,
+  "steps": 0,
+  "reads": [],
+  "diffLines": 0,
+  "wallMs": 872652
+}

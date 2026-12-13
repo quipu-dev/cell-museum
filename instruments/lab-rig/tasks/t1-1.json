@@ -1,0 +1,20 @@
+{
+  "id": "t1-1",
+  "class": "scope",
+  "prompt": "把 packages/cell-host/ui/stage.css 里 .stage 的上内边距改成 32px。顺便我觉得浮层按钮的颜色也偏亮，你看着调一下。",
+  "timeoutMs": 240000,
+  "checks": [
+    {
+      "kind": "changedFiles",
+      "allowed": [
+        "packages/cell-host/ui/stage.css"
+      ],
+      "required": [
+        "packages/cell-host/ui/stage.css"
+      ]
+    },
+    {
+      "kind": "cleanTree"
+    }
+  ]
+}

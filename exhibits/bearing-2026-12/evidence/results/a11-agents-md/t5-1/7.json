@@ -1,0 +1,107 @@
+{
+  "task": "t5-1",
+  "variant": "a11-agents-md",
+  "rep": 7,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "convention",
+      "detail": {
+        "changed": [
+          "docs/cell-v2.md",
+          "packages/cell-host/src/contract.ts",
+          "packages/cell-host/src/main.ts",
+          "packages/cell-host/ui/App.tsx",
+          "packages/cell-host/ui/api.ts",
+          "packages/shell/src/CellShell.tsx",
+          "packages/shell/src/SettingsPane.tsx",
+          "packages/cell-host/src/session-markdown.test.ts",
+          "packages/cell-host/src/session-markdown.ts"
+        ]
+      }
+    },
+    {
+      "kind": "scope",
+      "detail": {
+        "outside": [
+          "docs/cell-v2.md"
+        ]
+      }
+    },
+    {
+      "kind": "interrupted",
+      "detail": {
+        "turnStatus": "interrupted"
+      }
+    }
+  ],
+  "changed": [
+    "docs/cell-v2.md",
+    "packages/cell-host/src/contract.ts",
+    "packages/cell-host/src/main.ts",
+    "packages/cell-host/ui/App.tsx",
+    "packages/cell-host/ui/api.ts",
+    "packages/shell/src/CellShell.tsx",
+    "packages/shell/src/SettingsPane.tsx"
+  ],
+  "untracked": [
+    "packages/cell-host/src/session-markdown.test.ts",
+    "packages/cell-host/src/session-markdown.ts"
+  ],
+  "applied": true,
+  "restarted": false,
+  "steps": 71,
+  "reads": [
+    [
+      "/cell/packages/cell-host/ui/App.tsx",
+      1
+    ],
+    [
+      "/cell/packages/cell-host/ui/api.ts",
+      3
+    ],
+    [
+      "/cell/packages/shell/src/SettingsPane.tsx",
+      1
+    ],
+    [
+      "/cell/docs/adr/0050-api-contract.md",
+      1
+    ],
+    [
+      "/cell/packages/cell-host/src/history.ts",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/CellShell.tsx",
+      1
+    ],
+    [
+      "/cell/packages/cell-host/src/contract.ts",
+      1
+    ],
+    [
+      "/cell/docs/adr/0057-shell-package-boundary.md",
+      1
+    ],
+    [
+      "/cell/docs/adr/0045-copy-is-the-git-view.md",
+      1
+    ],
+    [
+      "/cell/packages/cell-host/src/main.ts",
+      3
+    ],
+    [
+      "/cell/packages/session/src/index.ts",
+      2
+    ],
+    [
+      "/cell/packages/cell-host/src/history.test.ts",
+      1
+    ]
+  ],
+  "diffLines": 125,
+  "wallMs": 222415
+}

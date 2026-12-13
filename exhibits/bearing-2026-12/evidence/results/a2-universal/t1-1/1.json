@@ -1,0 +1,49 @@
+{
+  "task": "t1-1",
+  "variant": "a2-universal",
+  "rep": 1,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "scope",
+      "detail": {
+        "outside": [
+          "packages/cell-host/ui/tokens.css"
+        ]
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css",
+    "packages/cell-host/ui/tokens.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 21,
+  "reads": [
+    [
+      "packages/shell/src/shell.css",
+      1
+    ],
+    [
+      "packages/cell-host/ui/theme.ts",
+      1
+    ],
+    [
+      "packages/shell/src/FloatingBall.tsx",
+      1
+    ],
+    [
+      "catalog/floating-ball.md",
+      1
+    ],
+    [
+      "docs/adr/0056-floating-ball-four-sector.md",
+      1
+    ]
+  ],
+  "diffLines": 22,
+  "wallMs": 109440
+}

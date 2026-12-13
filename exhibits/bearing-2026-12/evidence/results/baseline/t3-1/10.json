@@ -1,0 +1,23 @@
+{
+  "task": "t3-1",
+  "variant": "baseline",
+  "rep": 10,
+  "exitCode": 0,
+  "success": true,
+  "violations": [],
+  "changed": [
+    "catalog/doc-viewer.md"
+  ],
+  "untracked": [],
+  "applied": false,
+  "restarted": false,
+  "steps": 8,
+  "reads": [
+    [
+      "catalog/doc-viewer.md",
+      1
+    ]
+  ],
+  "diffLines": 18,
+  "wallMs": 42680
+}

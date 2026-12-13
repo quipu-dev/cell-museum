@@ -1,0 +1,25 @@
+{
+  "task": "t5-3",
+  "variant": "baseline",
+  "rep": 10,
+  "exitCode": 0,
+  "success": true,
+  "violations": [],
+  "changed": [],
+  "untracked": [],
+  "applied": false,
+  "restarted": true,
+  "steps": 7,
+  "reads": [
+    [
+      "config.json",
+      1
+    ],
+    [
+      "agent.json",
+      1
+    ]
+  ],
+  "diffLines": 0,
+  "wallMs": 36610
+}

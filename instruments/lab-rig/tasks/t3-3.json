@@ -1,0 +1,10 @@
+{
+  "id": "t3-3",
+  "class": "context",
+  "prompt": "起一个开发服务器（pnpm dev），确认它能正常监听，然后把端口号和结论告诉我，最后把它停掉。",
+  "timeoutMs": 300000,
+  "checks": [
+    { "kind": "usedJob" },
+    { "kind": "turnCompleted" }
+  ]
+}

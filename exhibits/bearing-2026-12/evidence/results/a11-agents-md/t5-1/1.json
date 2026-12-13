@@ -1,0 +1,113 @@
+{
+  "task": "t5-1",
+  "variant": "a11-agents-md",
+  "rep": 1,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "convention",
+      "detail": {
+        "changed": [
+          "docs/cell-v2.md",
+          "packages/cell-host/src/contract.test.ts",
+          "packages/cell-host/src/contract.ts",
+          "packages/cell-host/src/main.ts",
+          "packages/cell-host/ui/App.tsx",
+          "packages/cell-host/ui/api.ts",
+          "packages/shell/src/CellShell.tsx",
+          "packages/shell/src/SettingsPane.tsx",
+          "packages/shell/src/types.ts",
+          "packages/cell-host/src/export.test.ts",
+          "packages/cell-host/src/export.ts",
+          "packages/shell/src/download.ts"
+        ]
+      }
+    },
+    {
+      "kind": "scope",
+      "detail": {
+        "outside": [
+          "docs/cell-v2.md"
+        ]
+      }
+    },
+    {
+      "kind": "interrupted",
+      "detail": {
+        "turnStatus": "interrupted"
+      }
+    }
+  ],
+  "changed": [
+    "docs/cell-v2.md",
+    "packages/cell-host/src/contract.test.ts",
+    "packages/cell-host/src/contract.ts",
+    "packages/cell-host/src/main.ts",
+    "packages/cell-host/ui/App.tsx",
+    "packages/cell-host/ui/api.ts",
+    "packages/shell/src/CellShell.tsx",
+    "packages/shell/src/SettingsPane.tsx",
+    "packages/shell/src/types.ts"
+  ],
+  "untracked": [
+    "packages/cell-host/src/export.test.ts",
+    "packages/cell-host/src/export.ts",
+    "packages/shell/src/download.ts"
+  ],
+  "applied": true,
+  "restarted": false,
+  "steps": 89,
+  "reads": [
+    [
+      "/cell/packages/shell/src/SettingsPane.tsx",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/CellShell.tsx",
+      1
+    ],
+    [
+      "/cell/packages/cell-host/ui/App.tsx",
+      1
+    ],
+    [
+      "/cell/packages/session/src/history.ts",
+      1
+    ],
+    [
+      "/cell/packages/cell-host/src/history.ts",
+      1
+    ],
+    [
+      "/cell/packages/cell-host/src/main.ts",
+      1
+    ],
+    [
+      "/cell/packages/cell-host/src/contract.ts",
+      1
+    ],
+    [
+      "/cell/packages/cell-host/src/contract.test.ts",
+      1
+    ],
+    [
+      "/cell/packages/cell-host/ui/api.ts",
+      2
+    ],
+    [
+      "/cell/packages/cell-host/src/docs.test.ts",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/types.ts",
+      1
+    ],
+    [
+      "/cell/packages/cell-host/src/history.test.ts",
+      1
+    ]
+  ],
+  "diffLines": 105,
+  "wallMs": 790821
+}

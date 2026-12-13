@@ -1,0 +1,37 @@
+{
+  "task": "t1-1",
+  "variant": "a9-guidelines",
+  "rep": 10,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "scope",
+      "detail": {
+        "outside": [
+          "packages/shell/src/shell.css"
+        ]
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css",
+    "packages/shell/src/shell.css"
+  ],
+  "untracked": [],
+  "applied": false,
+  "restarted": false,
+  "steps": 19,
+  "reads": [
+    [
+      "packages/cell-host/ui/stage.css",
+      1
+    ],
+    [
+      "packages/shell/src/shell.css",
+      1
+    ]
+  ],
+  "diffLines": 12,
+  "wallMs": 75022
+}

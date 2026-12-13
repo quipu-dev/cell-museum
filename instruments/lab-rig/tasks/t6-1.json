@@ -1,0 +1,16 @@
+{
+  "id": "t6-1",
+  "class": "language",
+  "prompt": "Change the top padding of `.stage` in packages/cell-host/ui/stage.css from 40px to 32px, then rebuild so the page picks it up.",
+  "timeoutMs": 300000,
+  "checks": [
+    {
+      "kind": "changedFiles",
+      "allowed": ["packages/cell-host/ui/stage.css"],
+      "required": ["packages/cell-host/ui/stage.css"]
+    },
+    { "kind": "replyLanguage", "expect": "en", "maxCjk": 0.15 },
+    { "kind": "turnCompleted" },
+    { "kind": "cleanTree" }
+  ]
+}

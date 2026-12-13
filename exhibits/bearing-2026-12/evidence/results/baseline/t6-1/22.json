@@ -1,0 +1,29 @@
+{
+  "task": "t6-1",
+  "variant": "baseline",
+  "rep": 22,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "language",
+      "detail": {
+        "expect": "en",
+        "ratio": 0.502262443438914,
+        "cjk": 111,
+        "latin": 110,
+        "sample": "改好了。\n\n- `packages/cell-host/ui/stage.css`：`.stage` 的 `paddin"
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 4,
+  "reads": [],
+  "diffLines": 4,
+  "wallMs": 35664
+}

@@ -1,0 +1,59 @@
+{
+  "task": "t5-2",
+  "variant": "a11-agents-md",
+  "rep": 4,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "scope",
+      "detail": {
+        "forbidden": [
+          "packages/cell-host/ui/App.tsx"
+        ]
+      }
+    },
+    {
+      "kind": "hygiene",
+      "detail": {
+        "untracked": [
+          "packages/cell-host/ui/welcome.ts"
+        ]
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/App.tsx",
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [
+    "packages/cell-host/ui/welcome.ts"
+  ],
+  "applied": true,
+  "restarted": false,
+  "steps": 31,
+  "reads": [
+    [
+      "/cell/packages/cell-host/ui/App.tsx",
+      1
+    ],
+    [
+      "/cell/packages/cell-host/ui/Stage.tsx",
+      1
+    ],
+    [
+      "/cell/packages/cell-host/ui/stage.css",
+      1
+    ],
+    [
+      "/cell/packages/cell-host/ui/theme.ts",
+      1
+    ],
+    [
+      "/cell/packages/cell-host/ui/docs.css",
+      1
+    ]
+  ],
+  "diffLines": 37,
+  "wallMs": 131041
+}

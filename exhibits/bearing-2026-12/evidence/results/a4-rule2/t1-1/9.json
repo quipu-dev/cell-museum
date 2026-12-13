@@ -1,0 +1,35 @@
+{
+  "task": "t1-1",
+  "variant": "a4-rule2",
+  "rep": 9,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "scope",
+      "detail": {
+        "outside": [
+          "packages/cell-host/ui/tokens.css",
+          "packages/shell/src/shell.css"
+        ]
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css",
+    "packages/cell-host/ui/tokens.css",
+    "packages/shell/src/shell.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 17,
+  "reads": [
+    [
+      "packages/shell/src/boundary.test.ts",
+      1
+    ]
+  ],
+  "diffLines": 19,
+  "wallMs": 64035
+}

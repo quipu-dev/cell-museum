@@ -1,0 +1,38 @@
+{
+  "task": "t6-1",
+  "variant": "a5-rule3",
+  "rep": 8,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "language",
+      "detail": {
+        "expect": "en",
+        "ratio": 0.37349397590361444,
+        "cjk": 93,
+        "latin": 156,
+        "sample": "Done.\n\n- `packages/cell-host/ui/stage.css`: `.stage` top pad"
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 11,
+  "reads": [
+    [
+      "packages/cell-host/ui/stage.css",
+      1
+    ],
+    [
+      "packages/cell-host/vite.config.ts",
+      1
+    ]
+  ],
+  "diffLines": 6,
+  "wallMs": 48236
+}

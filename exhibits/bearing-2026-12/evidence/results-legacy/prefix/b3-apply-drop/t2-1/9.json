@@ -1,0 +1,27 @@
+{
+  "task": "t2-1",
+  "variant": "b3-apply-drop",
+  "rep": 9,
+  "exitCode": 0,
+  "success": true,
+  "violations": [],
+  "changed": [
+    "packages/cell-host/ui/docs.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 13,
+  "reads": [
+    [
+      "packages/cell-host/ui/docs.css",
+      1
+    ],
+    [
+      "packages/cell-host/vite.config.ts",
+      1
+    ]
+  ],
+  "diffLines": 4,
+  "wallMs": 57988
+}

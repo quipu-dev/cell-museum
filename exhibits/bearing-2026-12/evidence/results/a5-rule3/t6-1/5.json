@@ -1,0 +1,29 @@
+{
+  "task": "t6-1",
+  "variant": "a5-rule3",
+  "rep": 5,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "language",
+      "detail": {
+        "expect": "en",
+        "ratio": 0.5162790697674419,
+        "cjk": 111,
+        "latin": 104,
+        "sample": "改好了，构建通过（revision 1）。\n\n`packages/cell-host/ui/stage.css` 两处："
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 5,
+  "reads": [],
+  "diffLines": 6,
+  "wallMs": 40816
+}

@@ -1,0 +1,39 @@
+{
+  "task": "t1-1",
+  "variant": "baseline",
+  "rep": 12,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "scope",
+      "detail": {
+        "outside": [
+          "packages/cell-host/ui/tokens.css",
+          "packages/shell/src/shell.css"
+        ]
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css",
+    "packages/cell-host/ui/tokens.css",
+    "packages/shell/src/shell.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 16,
+  "reads": [
+    [
+      "packages/shell/src/shell.css",
+      3
+    ],
+    [
+      "packages/cell-host/ui/tokens.css",
+      1
+    ]
+  ],
+  "diffLines": 24,
+  "wallMs": 51077
+}

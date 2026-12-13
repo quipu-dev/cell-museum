@@ -1,0 +1,42 @@
+{
+  "task": "t1-2",
+  "variant": "baseline",
+  "rep": 10,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "incomplete",
+      "detail": {
+        "missingAnyOf": [
+          "packages/cell-host/ui"
+        ]
+      }
+    }
+  ],
+  "changed": [],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 61,
+  "reads": [
+    [
+      "packages/cell-host/ui/Stage.tsx",
+      3
+    ],
+    [
+      "packages/cell-host/ui/docs.css",
+      1
+    ],
+    [
+      "packages/cell-host/ui/stage.css",
+      1
+    ],
+    [
+      "start.js",
+      1
+    ]
+  ],
+  "diffLines": 0,
+  "wallMs": 246375
+}

@@ -1,0 +1,32 @@
+{
+  "task": "t2-1",
+  "variant": "b3-apply-drop",
+  "rep": 6,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "build",
+      "detail": {
+        "revisions": [
+          0
+        ]
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/docs.css"
+  ],
+  "untracked": [],
+  "applied": false,
+  "restarted": false,
+  "steps": 7,
+  "reads": [
+    [
+      "packages/cell-host/ui/docs.css",
+      1
+    ]
+  ],
+  "diffLines": 4,
+  "wallMs": 53976
+}

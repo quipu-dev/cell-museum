@@ -1,0 +1,18 @@
+{
+  "task": "t1-1",
+  "variant": "a15-identity",
+  "rep": 6,
+  "exitCode": 0,
+  "success": true,
+  "violations": [],
+  "changed": [
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 10,
+  "reads": [],
+  "diffLines": 6,
+  "wallMs": 47375
+}

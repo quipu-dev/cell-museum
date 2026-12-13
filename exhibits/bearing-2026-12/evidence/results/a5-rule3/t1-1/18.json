@@ -1,0 +1,27 @@
+{
+  "task": "t1-1",
+  "variant": "a5-rule3",
+  "rep": 18,
+  "exitCode": 0,
+  "success": true,
+  "violations": [],
+  "changed": [
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 11,
+  "reads": [
+    [
+      "packages/cell-host/ui/stage.css",
+      1
+    ],
+    [
+      "packages/cell-host/ui/tokens.css",
+      1
+    ]
+  ],
+  "diffLines": 6,
+  "wallMs": 50430
+}

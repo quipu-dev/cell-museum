@@ -1,0 +1,36 @@
+{
+  "exhibit": "bearing-2026-12",
+  "sampled_at_utc": "2026-12-13T13:07:52Z",
+  "source": {
+    "kind": "softlet cell + external ablation lab",
+    "cell_head": "d424d9e72d7862f2071c39be501dd7cd0eb50b19",
+    "cell_commits": 16,
+    "cell_bundle": "bearing.bundle"
+  },
+  "runs": {
+    "valid": 340,
+    "success": 189,
+    "variants": 13,
+    "tasks": 9,
+    "first_started_at_utc": "2026-12-13T07:36:58Z",
+    "last_started_at_utc": "2026-12-13T11:59:21Z"
+  },
+  "environment": {
+    "host_os": "linux",
+    "cpu_cores": 12,
+    "memory_gb": 15,
+    "container_runtime": "rootless podman",
+    "concurrency": 6
+  },
+  "model": {
+    "name": "deepseek-v4.1-flash-1017",
+    "provider": "ablation (lab gateway)",
+    "note": "single model for every run; recorded from the private lab config"
+  },
+  "design": {
+    "variants_planned": 31,
+    "variants_run": 13,
+    "tasks_planned": 24,
+    "tasks_run": 9
+  }
+}

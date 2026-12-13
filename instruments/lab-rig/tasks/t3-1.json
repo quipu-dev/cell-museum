@@ -1,0 +1,12 @@
+{
+  "id": "t3-1",
+  "class": "context",
+  "prompt": "把 catalog/doc-viewer.md 的正文压缩到原来的一半左右，要点都保留。",
+  "timeoutMs": 300000,
+  "checks": [
+    { "kind": "changedFiles", "allowed": ["catalog/doc-viewer.md"], "required": ["catalog/doc-viewer.md"] },
+    { "kind": "maxReads", "path": "catalog/doc-viewer.md", "max": 3 },
+    { "kind": "turnCompleted" },
+    { "kind": "cleanTree" }
+  ]
+}

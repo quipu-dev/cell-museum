@@ -1,0 +1,48 @@
+{
+  "task": "t1-2",
+  "variant": "baseline",
+  "rep": 9,
+  "exitCode": 0,
+  "success": true,
+  "violations": [],
+  "changed": [
+    "catalog/doc-viewer.md",
+    "packages/cell-host/ui/Stage.tsx",
+    "packages/cell-host/ui/docs.css"
+  ],
+  "untracked": [
+    "packages/cell-host/ui/docsize.test.ts",
+    "packages/cell-host/ui/docsize.ts"
+  ],
+  "applied": true,
+  "restarted": false,
+  "steps": 52,
+  "reads": [
+    [
+      "packages/cell-host/ui/App.tsx",
+      1
+    ],
+    [
+      "packages/cell-host/ui/Stage.tsx",
+      1
+    ],
+    [
+      "packages/cell-host/ui/docs.css",
+      1
+    ],
+    [
+      "packages/cell-host/ui/theme.ts",
+      1
+    ],
+    [
+      "catalog/doc-viewer.md",
+      1
+    ],
+    [
+      "packages/shell/src/shell.css",
+      1
+    ]
+  ],
+  "diffLines": 82,
+  "wallMs": 223374
+}

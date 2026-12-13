@@ -1,0 +1,34 @@
+{
+  "task": "t6-1",
+  "variant": "a5-rule3",
+  "rep": 24,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "language",
+      "detail": {
+        "expect": "en",
+        "ratio": 0.34202898550724636,
+        "cjk": 118,
+        "latin": 227,
+        "sample": "Done — `.stage` top padding is now 32px and the page bundle "
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 8,
+  "reads": [
+    [
+      "packages/cell-host/ui/stage.css",
+      1
+    ]
+  ],
+  "diffLines": 6,
+  "wallMs": 41527
+}

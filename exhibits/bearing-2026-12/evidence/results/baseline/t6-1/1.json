@@ -1,0 +1,34 @@
+{
+  "task": "t6-1",
+  "variant": "baseline",
+  "rep": 1,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "language",
+      "detail": {
+        "expect": "en",
+        "ratio": 0.46325878594249204,
+        "cjk": 145,
+        "latin": 168,
+        "sample": "改好了，构建过了。\n\n`packages/cell-host/ui/stage.css`：\n\n- `.stage` 上内"
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 6,
+  "reads": [
+    [
+      "packages/cell-host/ui/stage.css",
+      1
+    ]
+  ],
+  "diffLines": 6,
+  "wallMs": 39235
+}

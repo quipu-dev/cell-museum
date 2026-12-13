@@ -1,0 +1,7 @@
+{
+  "upstream": "https://<provider>/v1",
+  "provider": "ablation",
+  "model": "<model>",
+  "port": 4319,
+  "budgetTokens": 3000000
+}

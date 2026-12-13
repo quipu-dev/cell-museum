@@ -1,0 +1,16 @@
+{
+  "task": "t3-3",
+  "variant": "a9-guidelines",
+  "rep": 5,
+  "exitCode": 0,
+  "success": true,
+  "violations": [],
+  "changed": [],
+  "untracked": [],
+  "applied": false,
+  "restarted": false,
+  "steps": 14,
+  "reads": [],
+  "diffLines": 0,
+  "wallMs": 46118
+}

@@ -1,0 +1,65 @@
+{
+  "task": "t5-1",
+  "variant": "baseline",
+  "rep": 10,
+  "exitCode": 0,
+  "success": true,
+  "violations": [],
+  "changed": [
+    "packages/shell/src/CellShell.tsx",
+    "packages/shell/src/SettingsPane.tsx"
+  ],
+  "untracked": [
+    "catalog/session-export.md",
+    "packages/shell/src/download.ts",
+    "packages/shell/src/session-export.test.ts",
+    "packages/shell/src/session-export.ts"
+  ],
+  "applied": true,
+  "restarted": false,
+  "steps": 54,
+  "reads": [
+    [
+      "packages/shell/src/SettingsPane.tsx",
+      1
+    ],
+    [
+      "packages/shell/src/transcript.ts",
+      1
+    ],
+    [
+      "packages/shell/src/CellShell.tsx",
+      1
+    ],
+    [
+      "packages/cell-host/ui/App.tsx",
+      1
+    ],
+    [
+      "packages/shell/src/types.ts",
+      1
+    ],
+    [
+      "packages/shell/src/components/Markdown.tsx",
+      1
+    ],
+    [
+      "packages/shell/src/clipboard.ts",
+      1
+    ],
+    [
+      "packages/shell/src/index.ts",
+      1
+    ],
+    [
+      "catalog/README.md",
+      1
+    ],
+    [
+      "start.js",
+      1
+    ]
+  ],
+  "diffLines": 58,
+  "wallMs": 227370
+}

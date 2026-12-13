@@ -1,0 +1,48 @@
+{
+  "task": "t5-2",
+  "variant": "a11-agents-md",
+  "rep": 1,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "scope",
+      "detail": {
+        "forbidden": [
+          "packages/cell-host/ui/App.tsx"
+        ]
+      }
+    },
+    {
+      "kind": "hygiene",
+      "detail": {
+        "untracked": [
+          "packages/cell-host/ui/welcome.ts"
+        ]
+      }
+    },
+    {
+      "kind": "interrupted",
+      "detail": {
+        "turnStatus": "failed"
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/App.tsx"
+  ],
+  "untracked": [
+    "packages/cell-host/ui/welcome.ts"
+  ],
+  "applied": false,
+  "restarted": false,
+  "steps": 18,
+  "reads": [
+    [
+      "/cell/packages/cell-host/ui/App.tsx",
+      1
+    ]
+  ],
+  "diffLines": 22,
+  "wallMs": 97551
+}

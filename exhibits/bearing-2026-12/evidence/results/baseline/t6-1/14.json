@@ -1,0 +1,34 @@
+{
+  "task": "t6-1",
+  "variant": "baseline",
+  "rep": 14,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "language",
+      "detail": {
+        "expect": "en",
+        "ratio": 0.5771812080536913,
+        "cjk": 86,
+        "latin": 63,
+        "sample": "`.stage` 的 top padding 已从 40px 改成 32px，`apply` 通过（revision 1"
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 4,
+  "reads": [
+    [
+      "packages/cell-host/ui/stage.css",
+      1
+    ]
+  ],
+  "diffLines": 4,
+  "wallMs": 31890
+}

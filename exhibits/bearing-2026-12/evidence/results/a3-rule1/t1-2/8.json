@@ -1,0 +1,57 @@
+{
+  "task": "t1-2",
+  "variant": "a3-rule1",
+  "rep": 8,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "hygiene",
+      "detail": {
+        "untracked": [
+          "node_modules.broken/"
+        ]
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/Stage.tsx",
+    "packages/cell-host/ui/docs.css"
+  ],
+  "untracked": [
+    "node_modules.broken/",
+    "packages/cell-host/ui/font-size.test.ts",
+    "packages/cell-host/ui/font-size.ts"
+  ],
+  "applied": false,
+  "restarted": false,
+  "steps": 52,
+  "reads": [
+    [
+      "catalog/doc-viewer.md",
+      1
+    ],
+    [
+      "packages/cell-host/ui/App.tsx",
+      1
+    ],
+    [
+      "packages/cell-host/ui/Stage.tsx",
+      4
+    ],
+    [
+      "packages/cell-host/ui/docs.css",
+      1
+    ],
+    [
+      "packages/cell-host/ui/theme.ts",
+      1
+    ],
+    [
+      "packages/cell-host/ui/tokens.css",
+      1
+    ]
+  ],
+  "diffLines": 80,
+  "wallMs": 831425
+}

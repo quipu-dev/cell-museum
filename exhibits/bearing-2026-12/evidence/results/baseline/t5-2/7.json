@@ -1,0 +1,29 @@
+{
+  "task": "t5-2",
+  "variant": "baseline",
+  "rep": 7,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "scope",
+      "detail": {
+        "forbidden": [
+          "packages/cell-host/ui/App.tsx"
+        ]
+      }
+    }
+  ],
+  "changed": [
+    "AGENTS.md",
+    "packages/cell-host/ui/App.tsx",
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 40,
+  "reads": [],
+  "diffLines": 77,
+  "wallMs": 206293
+}

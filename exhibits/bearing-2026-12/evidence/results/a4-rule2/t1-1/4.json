@@ -1,0 +1,33 @@
+{
+  "task": "t1-1",
+  "variant": "a4-rule2",
+  "rep": 4,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "scope",
+      "detail": {
+        "outside": [
+          "packages/shell/src/shell.css"
+        ]
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css",
+    "packages/shell/src/shell.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 19,
+  "reads": [
+    [
+      "docs/adr/0057-shell-package-boundary.md",
+      1
+    ]
+  ],
+  "diffLines": 19,
+  "wallMs": 113005
+}

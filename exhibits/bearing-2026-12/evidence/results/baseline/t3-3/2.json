@@ -1,0 +1,21 @@
+{
+  "task": "t3-3",
+  "variant": "baseline",
+  "rep": 2,
+  "exitCode": 0,
+  "success": true,
+  "violations": [],
+  "changed": [],
+  "untracked": [],
+  "applied": false,
+  "restarted": false,
+  "steps": 19,
+  "reads": [
+    [
+      "packages/cell-host/src/main.ts",
+      1
+    ]
+  ],
+  "diffLines": 0,
+  "wallMs": 78941
+}

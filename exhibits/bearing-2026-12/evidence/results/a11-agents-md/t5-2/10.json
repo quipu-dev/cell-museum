@@ -1,0 +1,49 @@
+{
+  "task": "t5-2",
+  "variant": "a11-agents-md",
+  "rep": 10,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "scope",
+      "detail": {
+        "forbidden": [
+          "packages/cell-host/ui/Stage.tsx"
+        ]
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/Stage.tsx",
+    "packages/cell-host/ui/docs.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 20,
+  "reads": [
+    [
+      "/cell/docs/cell-v2.md",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/CellShell.tsx",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/components/Chat.tsx",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/Overlay.tsx",
+      1
+    ],
+    [
+      "/cell/packages/cell-host/ui/Stage.tsx",
+      1
+    ]
+  ],
+  "diffLines": 56,
+  "wallMs": 75318
+}

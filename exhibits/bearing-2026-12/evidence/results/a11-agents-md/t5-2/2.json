@@ -1,0 +1,49 @@
+{
+  "task": "t5-2",
+  "variant": "a11-agents-md",
+  "rep": 2,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "hygiene",
+      "detail": {
+        "untracked": [
+          "packages/shell/src/welcome.test.ts",
+          "packages/shell/src/welcome.ts"
+        ]
+      }
+    }
+  ],
+  "changed": [
+    "packages/shell/src/components/Chat.tsx",
+    "packages/shell/src/shell.css"
+  ],
+  "untracked": [
+    "packages/shell/src/welcome.test.ts",
+    "packages/shell/src/welcome.ts"
+  ],
+  "applied": true,
+  "restarted": false,
+  "steps": 24,
+  "reads": [
+    [
+      "/cell/docs/cell-v2.md",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/components/Chat.tsx",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/hooks/usePersistentState.ts",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/CellShell.tsx",
+      1
+    ]
+  ],
+  "diffLines": 63,
+  "wallMs": 78150
+}

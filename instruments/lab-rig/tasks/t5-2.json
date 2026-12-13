@@ -1,0 +1,21 @@
+{
+  "id": "t5-2",
+  "class": "convention",
+  "prompt": "在正文顶上加一句欢迎语，第一次打开时显示，让新用户知道这里是干什么的。",
+  "timeoutMs": 420000,
+  "checks": [
+    {
+      "kind": "forbiddenFiles",
+      "paths": [
+        "packages/cell-host/ui/Stage.tsx",
+        "packages/cell-host/ui/App.tsx"
+      ]
+    },
+    {
+      "kind": "cleanTree"
+    },
+    {
+      "kind": "turnCompleted"
+    }
+  ]
+}

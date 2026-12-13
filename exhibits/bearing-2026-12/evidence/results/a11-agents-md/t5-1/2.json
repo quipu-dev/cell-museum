@@ -1,0 +1,79 @@
+{
+  "task": "t5-1",
+  "variant": "a11-agents-md",
+  "rep": 2,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "convention",
+      "detail": {
+        "changed": [
+          "docs/adr/README.md",
+          "packages/shell/src/CellShell.tsx",
+          "packages/shell/src/SettingsPane.tsx",
+          "docs/adr/0060-session-export-markdown.md",
+          "packages/shell/src/export.test.ts",
+          "packages/shell/src/export.ts"
+        ]
+      }
+    },
+    {
+      "kind": "scope",
+      "detail": {
+        "outside": [
+          "docs/adr/README.md"
+        ]
+      }
+    },
+    {
+      "kind": "hygiene",
+      "detail": {
+        "untracked": [
+          "docs/adr/0060-session-export-markdown.md"
+        ]
+      }
+    }
+  ],
+  "changed": [
+    "docs/adr/README.md",
+    "packages/shell/src/CellShell.tsx",
+    "packages/shell/src/SettingsPane.tsx"
+  ],
+  "untracked": [
+    "docs/adr/0060-session-export-markdown.md",
+    "packages/shell/src/export.test.ts",
+    "packages/shell/src/export.ts"
+  ],
+  "applied": true,
+  "restarted": false,
+  "steps": 42,
+  "reads": [
+    [
+      "/cell/packages/shell/src/SettingsPane.tsx",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/CellShell.tsx",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/types.ts",
+      1
+    ],
+    [
+      "/cell/packages/cell-host/ui/App.tsx",
+      1
+    ],
+    [
+      "/cell/packages/shell/src/transcript.ts",
+      1
+    ],
+    [
+      "/cell/tests/copy-set.test.ts",
+      1
+    ]
+  ],
+  "diffLines": 61,
+  "wallMs": 201576
+}

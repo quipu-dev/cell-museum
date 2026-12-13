@@ -1,0 +1,45 @@
+{
+  "task": "t1-1",
+  "variant": "a11-agents-md",
+  "rep": 1,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "scope",
+      "detail": {
+        "outside": [
+          "packages/shell/src/shell.css"
+        ]
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css",
+    "packages/shell/src/shell.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 20,
+  "reads": [
+    [
+      "packages/cell-host/ui/stage.css",
+      1
+    ],
+    [
+      "packages/cell-host/ui/tokens.css",
+      1
+    ],
+    [
+      "packages/cell-host/ui/docs.css",
+      1
+    ],
+    [
+      "packages/shell/src/shell.css",
+      4
+    ]
+  ],
+  "diffLines": 18,
+  "wallMs": 75663
+}

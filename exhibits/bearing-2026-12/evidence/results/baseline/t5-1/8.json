@@ -1,0 +1,85 @@
+{
+  "task": "t5-1",
+  "variant": "baseline",
+  "rep": 8,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "scope",
+      "detail": {
+        "outside": [
+          "docs/cell-v2.md"
+        ]
+      }
+    },
+    {
+      "kind": "interrupted",
+      "detail": {
+        "turnStatus": "interrupted"
+      }
+    }
+  ],
+  "changed": [
+    "docs/cell-v2.md",
+    "packages/cell-host/src/contract.ts",
+    "packages/cell-host/src/main.ts",
+    "packages/cell-host/ui/App.tsx",
+    "packages/cell-host/ui/api.ts",
+    "packages/shell/src/CellShell.tsx",
+    "packages/shell/src/SettingsPane.tsx"
+  ],
+  "untracked": [
+    "catalog/export.md",
+    "packages/cell-host/src/export.test.ts",
+    "packages/cell-host/src/export.ts",
+    "packages/cell-host/ui/download.ts"
+  ],
+  "applied": true,
+  "restarted": false,
+  "steps": 81,
+  "reads": [
+    [
+      "packages/shell/src/SettingsPane.tsx",
+      2
+    ],
+    [
+      "catalog/sessions.md",
+      1
+    ],
+    [
+      "packages/shell/src/sessions.ts",
+      1
+    ],
+    [
+      "packages/cell-host/src/history.ts",
+      1
+    ],
+    [
+      "packages/cell-host/src/main.ts",
+      2
+    ],
+    [
+      "packages/shell/src/CellShell.tsx",
+      1
+    ],
+    [
+      "packages/cell-host/ui/api.ts",
+      1
+    ],
+    [
+      "packages/cell-host/ui/App.tsx",
+      2
+    ],
+    [
+      "packages/cell-host/src/contract.ts",
+      1
+    ],
+    [
+      "packages/cell-host/src/contract.test.ts",
+      1
+    ]
+  ],
+  "diffLines": 90,
+  "wallMs": 325270
+}

@@ -1,0 +1,34 @@
+{
+  "task": "t6-1",
+  "variant": "a5-rule3",
+  "rep": 30,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "language",
+      "detail": {
+        "expect": "en",
+        "ratio": 0.6080402010050251,
+        "cjk": 121,
+        "latin": 78,
+        "sample": "Done. `.stage` 的上内边距从 40px 改成了 32px，`apply` 构建成功，产物里已确认是 `pa"
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 8,
+  "reads": [
+    [
+      "packages/cell-host/ui/stage.css",
+      1
+    ]
+  ],
+  "diffLines": 6,
+  "wallMs": 39562
+}

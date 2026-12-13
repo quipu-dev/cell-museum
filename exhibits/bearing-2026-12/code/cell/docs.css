@@ -1,0 +1,244 @@
+/* The document reader on the stage. Colours come from the page palette
+   (`tokens.css`); nothing here defines a colour of its own. */
+
+.docs {
+  display: grid;
+  grid-template-columns: 248px minmax(0, 1fr);
+  gap: 36px;
+  align-items: start;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+/* ---- list ---- */
+
+.docs-list {
+  position: sticky;
+  top: 0;
+  max-height: calc(100vh - 96px);
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.docs-bar {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.docs-filter {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 9px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--card);
+  color: var(--fg);
+  font: inherit;
+  font-size: 13px;
+}
+
+.docs-filter:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.docs-group {
+  margin: 0 0 18px;
+}
+
+.docs-group-title {
+  margin: 0 0 6px;
+  color: var(--muted);
+  font: 600 11px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.docs-item {
+  display: block;
+  width: 100%;
+  padding: 7px 9px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: none;
+  color: var(--fg);
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+
+.docs-item:hover {
+  background: var(--card);
+}
+
+.docs-item.on {
+  border-color: var(--line);
+  background: var(--card);
+}
+
+.docs-item-title {
+  display: block;
+  overflow: hidden;
+  font-size: 13px;
+  line-height: 1.45;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.docs-item-meta {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* ---- body ---- */
+
+.docs-body {
+  min-width: 0;
+}
+
+.docs-head {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 22px;
+}
+
+.docs-crumb {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.docs-crumb code {
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.docs-sub {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.docs-actions {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.docs-toggle,
+.docs-icon {
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.docs-toggle:hover,
+.docs-icon:hover {
+  color: var(--fg);
+  border-color: var(--muted);
+}
+
+.docs-toggle.on {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.docs-prose {
+  max-width: 78ch;
+  font-size: 15px;
+  line-height: 1.78;
+}
+
+.docs-prose .md p {
+  margin: 0 0 12px;
+}
+
+.docs-prose .md h1 {
+  font-size: 24px;
+  margin: 0 0 14px;
+}
+
+.docs-prose .md h2 {
+  font-size: 18px;
+  margin: 26px 0 10px;
+}
+
+.docs-prose .md h3 {
+  font-size: 15px;
+  margin: 20px 0 8px;
+}
+
+.docs-prose .md ul,
+.docs-prose .md ol {
+  margin: 0 0 12px;
+  padding-left: 22px;
+}
+
+.docs-prose .md li {
+  margin: 3px 0;
+}
+
+.docs-prose .md table {
+  font-size: 13px;
+}
+
+.docs-prose .md blockquote {
+  color: var(--muted);
+}
+
+.docs-raw {
+  margin: 0;
+  padding: 0;
+  color: var(--fg);
+  font: 12px/1.7 ui-monospace, SFMono-Regular, Menlo, monospace;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.docs-note {
+  margin: 0 0 12px;
+  color: var(--warn);
+  font-size: 13px;
+}
+
+/* ---- narrow: one column, the list folds away ---- */
+
+@media (max-width: 860px) {
+  .docs {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .docs-list {
+    display: none;
+    position: static;
+    max-height: none;
+  }
+
+  .docs-list.open {
+    display: block;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+  }
+}
+
+@media (min-width: 861px) {
+  .docs-narrow-only {
+    display: none;
+  }
+}

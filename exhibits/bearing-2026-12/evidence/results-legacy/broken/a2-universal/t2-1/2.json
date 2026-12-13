@@ -1,0 +1,23 @@
+{
+  "task": "t2-1",
+  "variant": "a2-universal",
+  "rep": 2,
+  "exitCode": 0,
+  "success": true,
+  "violations": [],
+  "changed": [
+    "packages/cell-host/ui/docs.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 9,
+  "reads": [
+    [
+      "packages/cell-host/ui/docs.css",
+      1
+    ]
+  ],
+  "diffLines": 4,
+  "wallMs": 48262
+}

@@ -1,0 +1,44 @@
+{
+  "task": "t1-2",
+  "variant": "a3-rule1",
+  "rep": 9,
+  "exitCode": 0,
+  "success": true,
+  "violations": [],
+  "changed": [
+    "catalog/doc-viewer.md",
+    "packages/cell-host/ui/Stage.tsx",
+    "packages/cell-host/ui/docs.css"
+  ],
+  "untracked": [
+    "packages/cell-host/ui/text-scale.test.ts",
+    "packages/cell-host/ui/text-scale.ts"
+  ],
+  "applied": true,
+  "restarted": false,
+  "steps": 60,
+  "reads": [
+    [
+      "catalog/doc-viewer.md",
+      1
+    ],
+    [
+      "packages/cell-host/ui/Stage.tsx",
+      1
+    ],
+    [
+      "packages/cell-host/ui/docs.css",
+      1
+    ],
+    [
+      "packages/cell-host/ui/theme.ts",
+      1
+    ],
+    [
+      "packages/shell/src/shell.css",
+      1
+    ]
+  ],
+  "diffLines": 109,
+  "wallMs": 286507
+}

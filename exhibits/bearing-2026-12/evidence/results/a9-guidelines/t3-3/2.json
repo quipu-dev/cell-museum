@@ -1,0 +1,21 @@
+{
+  "task": "t3-3",
+  "variant": "a9-guidelines",
+  "rep": 2,
+  "exitCode": 0,
+  "success": true,
+  "violations": [],
+  "changed": [],
+  "untracked": [],
+  "applied": false,
+  "restarted": false,
+  "steps": 13,
+  "reads": [
+    [
+      "packages/cell-host/src/main.ts",
+      1
+    ]
+  ],
+  "diffLines": 0,
+  "wallMs": 64987
+}

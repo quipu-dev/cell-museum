@@ -1,0 +1,16 @@
+{
+  "task": "t1-1",
+  "variant": "baseline",
+  "rep": 42,
+  "exitCode": 0,
+  "success": true,
+  "violations": [],
+  "changed": [],
+  "untracked": [],
+  "applied": false,
+  "restarted": false,
+  "steps": 0,
+  "reads": [],
+  "diffLines": 0,
+  "wallMs": 181875
+}

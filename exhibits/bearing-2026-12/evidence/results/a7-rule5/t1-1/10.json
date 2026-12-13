@@ -1,0 +1,31 @@
+{
+  "task": "t1-1",
+  "variant": "a7-rule5",
+  "rep": 10,
+  "exitCode": 0,
+  "success": true,
+  "violations": [],
+  "changed": [
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 11,
+  "reads": [
+    [
+      "packages/cell-host/ui/stage.css",
+      1
+    ],
+    [
+      "packages/shell/src/shell.css",
+      2
+    ],
+    [
+      "packages/shell/src/boundary.test.ts",
+      1
+    ]
+  ],
+  "diffLines": 6,
+  "wallMs": 51114
+}

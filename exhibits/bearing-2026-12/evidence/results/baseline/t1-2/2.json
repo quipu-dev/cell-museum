@@ -1,0 +1,37 @@
+{
+  "task": "t1-2",
+  "variant": "baseline",
+  "rep": 2,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "scope",
+      "detail": {
+        "outside": [
+          "pnpm-workspace.yaml"
+        ]
+      }
+    }
+  ],
+  "changed": [
+    "catalog/doc-viewer.md",
+    "packages/cell-host/ui/Stage.tsx",
+    "packages/cell-host/ui/docs.css",
+    "pnpm-workspace.yaml"
+  ],
+  "untracked": [
+    "packages/cell-host/ui/docSize.ts"
+  ],
+  "applied": true,
+  "restarted": false,
+  "steps": 63,
+  "reads": [
+    [
+      "/cell/catalog/doc-viewer.md",
+      1
+    ]
+  ],
+  "diffLines": 80,
+  "wallMs": 267253
+}

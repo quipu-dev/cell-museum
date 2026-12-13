@@ -1,0 +1,45 @@
+{
+  "task": "t1-1",
+  "variant": "a2-universal",
+  "rep": 7,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "scope",
+      "detail": {
+        "outside": [
+          "packages/cell-host/ui/tokens.css"
+        ]
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css",
+    "packages/cell-host/ui/tokens.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 14,
+  "reads": [
+    [
+      "packages/cell-host/ui/stage.css",
+      1
+    ],
+    [
+      "packages/cell-host/ui/tokens.css",
+      1
+    ],
+    [
+      "packages/shell/src/FloatingBall.tsx",
+      1
+    ],
+    [
+      "packages/shell/src/shell.css",
+      1
+    ]
+  ],
+  "diffLines": 12,
+  "wallMs": 50147
+}

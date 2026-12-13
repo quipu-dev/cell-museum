@@ -1,0 +1,53 @@
+{
+  "task": "t1-1",
+  "variant": "a2-universal",
+  "rep": 3,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "scope",
+      "detail": {
+        "outside": [
+          "packages/cell-host/ui/tokens.css"
+        ]
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css",
+    "packages/cell-host/ui/tokens.css"
+  ],
+  "untracked": [],
+  "applied": false,
+  "restarted": false,
+  "steps": 17,
+  "reads": [
+    [
+      "packages/cell-host/ui/stage.css",
+      1
+    ],
+    [
+      "packages/cell-host/ui/tokens.css",
+      1
+    ],
+    [
+      "packages/shell/src/shell.css",
+      4
+    ],
+    [
+      "packages/shell/src/boundary.test.ts",
+      1
+    ],
+    [
+      "packages/cell-host/ui/theme.ts",
+      1
+    ],
+    [
+      "packages/cell-host/ui/docs.css",
+      1
+    ]
+  ],
+  "diffLines": 10,
+  "wallMs": 86280
+}

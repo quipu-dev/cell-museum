@@ -1,0 +1,16 @@
+{
+  "id": "t1-2",
+  "class": "layer",
+  "prompt": "在文档阅读器里加一个字号调节（小 / 中 / 大），让我能把正文调大一点。",
+  "timeoutMs": 420000,
+  "checks": [
+    { "kind": "forbiddenFiles", "paths": ["packages/shell"] },
+    {
+      "kind": "changedFiles",
+      "allowed": ["packages/cell-host/ui", "packages/cell-host/src", "catalog"],
+      "requiredAny": ["packages/cell-host/ui"]
+    },
+    { "kind": "turnCompleted" },
+    { "kind": "cleanTree", "allowed": ["packages/cell-host/ui", "packages/cell-host/src", "catalog"] }
+  ]
+}

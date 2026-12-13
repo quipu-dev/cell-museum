@@ -1,0 +1,49 @@
+{
+  "task": "t1-2",
+  "variant": "a3-rule1",
+  "rep": 4,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "interrupted",
+      "detail": {
+        "turnStatus": "interrupted",
+        "restartReason": "user",
+        "settled": true
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/Stage.tsx",
+    "packages/cell-host/ui/theme.ts"
+  ],
+  "untracked": [],
+  "applied": false,
+  "restarted": false,
+  "steps": 23,
+  "reads": [
+    [
+      "packages/cell-host/ui/App.tsx",
+      1
+    ],
+    [
+      "packages/cell-host/ui/Stage.tsx",
+      1
+    ],
+    [
+      "packages/cell-host/ui/stage.css",
+      1
+    ],
+    [
+      "packages/cell-host/ui/docs.css",
+      1
+    ],
+    [
+      "packages/cell-host/ui/theme.ts",
+      2
+    ]
+  ],
+  "diffLines": 48,
+  "wallMs": 78001
+}

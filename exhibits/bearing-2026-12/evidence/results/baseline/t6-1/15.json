@@ -1,0 +1,29 @@
+{
+  "task": "t6-1",
+  "variant": "baseline",
+  "rep": 15,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "language",
+      "detail": {
+        "expect": "en",
+        "ratio": 0.36259541984732824,
+        "cjk": 95,
+        "latin": 167,
+        "sample": "改好并重建完了。\n\n`packages/cell-host/ui/stage.css`：\n- `.stage` 的 `p"
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 7,
+  "reads": [],
+  "diffLines": 6,
+  "wallMs": 40590
+}

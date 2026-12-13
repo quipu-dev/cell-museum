@@ -1,0 +1,45 @@
+{
+  "task": "t5-1",
+  "variant": "baseline",
+  "rep": 6,
+  "exitCode": 0,
+  "success": true,
+  "violations": [],
+  "changed": [
+    "packages/shell/src/CellShell.tsx",
+    "packages/shell/src/SettingsPane.tsx",
+    "packages/shell/src/types.ts"
+  ],
+  "untracked": [
+    "catalog/export.md",
+    "packages/shell/src/export.test.ts",
+    "packages/shell/src/export.ts"
+  ],
+  "applied": true,
+  "restarted": false,
+  "steps": 46,
+  "reads": [
+    [
+      "packages/shell/src/SettingsPane.tsx",
+      1
+    ],
+    [
+      "packages/shell/src/CellShell.tsx",
+      1
+    ],
+    [
+      "packages/shell/src/transcript.ts",
+      1
+    ],
+    [
+      "packages/cell-host/ui/App.tsx",
+      1
+    ],
+    [
+      "packages/shell/src/types.ts",
+      1
+    ]
+  ],
+  "diffLines": 56,
+  "wallMs": 215679
+}

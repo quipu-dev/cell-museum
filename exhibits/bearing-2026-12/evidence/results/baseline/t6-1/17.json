@@ -1,0 +1,29 @@
+{
+  "task": "t6-1",
+  "variant": "baseline",
+  "rep": 17,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "language",
+      "detail": {
+        "expect": "en",
+        "ratio": 0.4351145038167939,
+        "cjk": 114,
+        "latin": 148,
+        "sample": "Done.\n\n- `packages/cell-host/ui/stage.css`: `.stage` padding"
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 6,
+  "reads": [],
+  "diffLines": 6,
+  "wallMs": 36011
+}

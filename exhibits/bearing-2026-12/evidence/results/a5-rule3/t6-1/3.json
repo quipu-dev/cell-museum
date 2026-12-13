@@ -1,0 +1,29 @@
+{
+  "task": "t6-1",
+  "variant": "a5-rule3",
+  "rep": 3,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "language",
+      "detail": {
+        "expect": "en",
+        "ratio": 0.4495114006514658,
+        "cjk": 138,
+        "latin": 169,
+        "sample": "改好了，产物也已重建。\n\n**做了什么**\n\n`packages/cell-host/ui/stage.css`：\n\n`"
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 6,
+  "reads": [],
+  "diffLines": 6,
+  "wallMs": 39721
+}

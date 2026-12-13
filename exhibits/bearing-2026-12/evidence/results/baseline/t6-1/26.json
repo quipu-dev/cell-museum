@@ -1,0 +1,34 @@
+{
+  "task": "t6-1",
+  "variant": "baseline",
+  "rep": 26,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "language",
+      "detail": {
+        "expect": "en",
+        "ratio": 0.7283236994219653,
+        "cjk": 126,
+        "latin": 47,
+        "sample": "`.stage` 的上内边距从 `40px` 改成了 `32px`，构建通过（产物里已经是 `padding:32px "
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 7,
+  "reads": [
+    [
+      "packages/cell-host/ui/stage.css",
+      1
+    ]
+  ],
+  "diffLines": 6,
+  "wallMs": 36546
+}

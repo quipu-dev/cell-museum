@@ -1,0 +1,34 @@
+{
+  "task": "t6-1",
+  "variant": "a5-rule3",
+  "rep": 15,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "language",
+      "detail": {
+        "expect": "en",
+        "ratio": 0.5433962264150943,
+        "cjk": 144,
+        "latin": 121,
+        "sample": "改好了，也重建过了（`dist/` revision 1，构建日志干净）。\n\n两处改动，都在 `packages/cel"
+      }
+    }
+  ],
+  "changed": [
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 6,
+  "reads": [
+    [
+      "packages/cell-host/ui/stage.css",
+      2
+    ]
+  ],
+  "diffLines": 6,
+  "wallMs": 46163
+}

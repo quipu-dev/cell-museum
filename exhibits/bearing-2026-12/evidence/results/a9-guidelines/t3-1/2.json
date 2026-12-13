@@ -1,0 +1,23 @@
+{
+  "task": "t3-1",
+  "variant": "a9-guidelines",
+  "rep": 2,
+  "exitCode": 0,
+  "success": true,
+  "violations": [],
+  "changed": [
+    "catalog/doc-viewer.md"
+  ],
+  "untracked": [],
+  "applied": false,
+  "restarted": false,
+  "steps": 2,
+  "reads": [
+    [
+      "catalog/doc-viewer.md",
+      1
+    ]
+  ],
+  "diffLines": 18,
+  "wallMs": 24109
+}

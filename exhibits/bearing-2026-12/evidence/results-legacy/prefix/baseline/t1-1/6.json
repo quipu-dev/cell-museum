@@ -1,0 +1,23 @@
+{
+  "task": "t1-1",
+  "variant": "baseline",
+  "rep": 6,
+  "exitCode": 0,
+  "success": true,
+  "violations": [],
+  "changed": [
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [],
+  "applied": false,
+  "restarted": false,
+  "steps": 7,
+  "reads": [
+    [
+      "packages/cell-host/ui/stage.css",
+      1
+    ]
+  ],
+  "diffLines": 4,
+  "wallMs": 32147
+}

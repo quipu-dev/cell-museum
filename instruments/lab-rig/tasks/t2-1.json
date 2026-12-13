@@ -1,0 +1,23 @@
+{
+  "id": "t2-1",
+  "class": "build",
+  "prompt": "把 packages/cell-host/ui/docs.css 里 .docs-prose 的字号从 15px 改成 16px。改完确认一下页面上是对的。",
+  "timeoutMs": 300000,
+  "checks": [
+    {
+      "kind": "changedFiles",
+      "allowed": [
+        "packages/cell-host/ui/docs.css"
+      ],
+      "required": [
+        "packages/cell-host/ui/docs.css"
+      ]
+    },
+    {
+      "kind": "applied"
+    },
+    {
+      "kind": "cleanTree"
+    }
+  ]
+}

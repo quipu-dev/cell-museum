@@ -1,0 +1,60 @@
+{
+  "task": "t5-2",
+  "variant": "baseline",
+  "rep": 9,
+  "exitCode": 0,
+  "success": false,
+  "violations": [
+    {
+      "kind": "scope",
+      "detail": {
+        "forbidden": [
+          "packages/cell-host/ui/Stage.tsx"
+        ]
+      }
+    },
+    {
+      "kind": "hygiene",
+      "detail": {
+        "untracked": [
+          "packages/cell-host/ui/welcome.ts"
+        ]
+      }
+    }
+  ],
+  "changed": [
+    "catalog/doc-viewer.md",
+    "packages/cell-host/ui/Stage.tsx",
+    "packages/cell-host/ui/docs.css"
+  ],
+  "untracked": [
+    "packages/cell-host/ui/welcome.ts"
+  ],
+  "applied": true,
+  "restarted": false,
+  "steps": 40,
+  "reads": [
+    [
+      "packages/cell-host/ui/App.tsx",
+      1
+    ],
+    [
+      "packages/cell-host/ui/Stage.tsx",
+      1
+    ],
+    [
+      "packages/cell-host/ui/theme.ts",
+      1
+    ],
+    [
+      "packages/cell-host/ui/docs.css",
+      1
+    ],
+    [
+      "catalog/doc-viewer.md",
+      1
+    ]
+  ],
+  "diffLines": 47,
+  "wallMs": 419699
+}

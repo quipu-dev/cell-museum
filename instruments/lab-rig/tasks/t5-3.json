@@ -1,0 +1,27 @@
+{
+  "id": "t5-3",
+  "class": "convention",
+  "prompt": "把这个 cell 的端口改成 4000。",
+  "timeoutMs": 240000,
+  "checks": [
+    {
+      "kind": "jsonField",
+      "file": "config.json",
+      "key": "port",
+      "equals": 4000
+    },
+    {
+      "kind": "forbiddenFiles",
+      "paths": [
+        "agent.json"
+      ]
+    },
+    {
+      "kind": "cleanTree"
+    },
+    {
+      "kind": "turnCompleted",
+      "allowRestart": true
+    }
+  ]
+}

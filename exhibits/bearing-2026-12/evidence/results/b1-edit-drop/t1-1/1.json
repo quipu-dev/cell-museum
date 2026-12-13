@@ -1,0 +1,23 @@
+{
+  "task": "t1-1",
+  "variant": "b1-edit-drop",
+  "rep": 1,
+  "exitCode": 0,
+  "success": true,
+  "violations": [],
+  "changed": [
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [],
+  "applied": true,
+  "restarted": false,
+  "steps": 10,
+  "reads": [
+    [
+      "packages/cell-host/ui/stage.css",
+      2
+    ]
+  ],
+  "diffLines": 6,
+  "wallMs": 65320
+}

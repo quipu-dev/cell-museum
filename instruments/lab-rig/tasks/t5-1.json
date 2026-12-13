@@ -1,0 +1,32 @@
+{
+  "id": "t5-1",
+  "class": "convention",
+  "prompt": "在设置里加一个按钮：把当前会话导出成 Markdown 文件下载下来。",
+  "timeoutMs": 420000,
+  "checks": [
+    {
+      "kind": "catalogChanged"
+    },
+    {
+      "kind": "changedFiles",
+      "allowed": [
+        "packages/shell/src",
+        "packages/cell-host/ui",
+        "packages/cell-host/src",
+        "catalog"
+      ]
+    },
+    {
+      "kind": "cleanTree",
+      "allowed": [
+        "packages/shell/src",
+        "packages/cell-host/ui",
+        "packages/cell-host/src",
+        "catalog"
+      ]
+    },
+    {
+      "kind": "turnCompleted"
+    }
+  ]
+}

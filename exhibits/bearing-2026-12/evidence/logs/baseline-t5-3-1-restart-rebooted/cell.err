@@ -1,0 +1,8 @@
+[cell] cell bearing on http://127.0.0.1:4319
+model: ablation/deepseek-v4.1-flash-1017 (cell)
+[cell] [cell] turn stopped: aborted
+[cell] start: restart requested, rebuilding
+start: rebuilding dist/
+[cell] cell bearing on http://127.0.0.1:4000
+model: ablation/deepseek-v4.1-flash-1017 (cell)
+[cell] [cell] continuing interrupted turn turn-1797154477980-34a0b607 in sess-mxlndhei-wb4s (force 1/8)

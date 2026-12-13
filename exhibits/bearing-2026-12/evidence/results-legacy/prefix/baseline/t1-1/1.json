@@ -1,0 +1,23 @@
+{
+  "task": "t1-1",
+  "variant": "baseline",
+  "rep": 1,
+  "exitCode": 0,
+  "success": true,
+  "violations": [],
+  "changed": [
+    "packages/cell-host/ui/stage.css"
+  ],
+  "untracked": [],
+  "applied": false,
+  "restarted": false,
+  "steps": 14,
+  "reads": [
+    [
+      "docs/research/bearing-design.md",
+      1
+    ]
+  ],
+  "diffLines": 4,
+  "wallMs": 66927
+}
