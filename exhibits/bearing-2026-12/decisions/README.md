@@ -35,6 +35,8 @@
 - **关联产物**：无（规则保留）。
 - **source_ref**：`evidence/results/baseline/t1-1/`、`evidence/results/a3-rule1/t1-1/`。
 - **注意**：这是单任务结论。`t1-2` 同维度无差异；不要写成“普遍承重”。
+- **改写候选**：把“跨层/共享部分先说再做”加进规则 1，见 `../open/README.md` O01；
+  2026-12-13 决定不加。
 
 ## D3 保留“能力变化与 catalog 同一次提交”
 

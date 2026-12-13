@@ -24,6 +24,7 @@
 | `bearing.bundle` | cell 的完整 git 历史；`git clone` 可还原工作树 |
 | `results.csv` | 340 次运行，一行一次；列见下 |
 | `summary.csv` | 变体 × 任务聚合：n、通过、墙钟中位数、步数中位数、违规种类 |
+| `summary.README.md` | 聚合表的读法：`baseline/t6-1` 跨了模板重建，不能直接看 50% |
 | `runs.jsonl` | 每次运行的完整 `result.json` + `run.json`，一行一条 |
 | `results/<variant>/<task>/<rep>.json` | 原始判据输出，按运行排列 |
 | `results-legacy/` | 判据改过之前的三个批次（63 + 65 + 68 次）；不与主数据集合并，只用于解释数字出处 |
